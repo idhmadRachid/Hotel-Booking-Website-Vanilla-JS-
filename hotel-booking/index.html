@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hôtel de Luxe | Accueil</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="brand"><span class="mark"></span>Hôtel de Luxe</div>
+    <button class="menu-toggle" id="menuToggle">Menu</button>
+    <nav class="nav" id="mainNav">
+      <a href="index.html">Accueil</a>
+      <a href="rooms.html">Chambres</a>
+      <a href="gallery.html">Galerie</a>
+      <a href="about.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn primary" href="booking.html">Réserver</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-wrap">
+      <div class="hero-img" id="heroImage"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <div class="hero-grid">
+          <div>
+            <div class="kicker">bienvenue</div>
+            <h1>Bienvenue dans notre hôtel & resort luxueux</h1>
+            <p>
+              Une expérience haut de gamme, pensée pour votre confort : chambres élégantes,
+              services exclusifs et moments inoubliables.
+            </p>
+            <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap">
+              <a class="btn primary" href="rooms.html">Découvrir les chambres</a>
+              <a class="btn ghost" href="#facilities">Nos services</a>
+            </div>
+          </div>
+
+          <form class="search-card" action="rooms.html">
+            <div class="search-title">
+              <h3>Rechercher</h3>
+              <span class="small">Meilleur prix</span>
+            </div>
+
+            <div class="grid2">
+              <div class="field">
+                <label>Arrivée</label>
+                <input type="date" name="checkin" required>
+              </div>
+              <div class="field">
+                <label>Départ</label>
+                <input type="date" name="checkout" required>
+              </div>
+              <div class="field">
+                <label>Adultes</label>
+                <select name="adults">
+                  <option>1</option><option selected>2</option><option>3</option><option>4</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Enfants</label>
+                <select name="children">
+                  <option selected>0</option><option>1</option><option>2</option><option>3</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="margin-top:10px">
+              <button class="btn primary" type="submit">Voir les disponibilités</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Collection de chambres & suites</h2>
+      <p>Curated pour correspondre à vos envies : confort, élégance et tranquillité.</p>
+    </div>
+
+    <div class="grid cols-3">
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80" alt="Deluxe"></div>
+        <div class="card-body">
+          <span class="badge">★ Deluxe</span>
+          <h3>Chambre Deluxe</h3>
+          <div class="meta">2 adultes • 1 enfant</div>
+          <div class="price">120 € <span class="meta">/ nuit</span></div>
+          <div class="actions">
+            <a class="btn ghost" href="room-details.html?id=1">Détails</a>
+            <a class="btn primary" href="booking.html?roomId=1">Réserver</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=1600&q=80" alt="Standard"></div>
+        <div class="card-body">
+          <span class="badge">★ Standard</span>
+          <h3>Chambre Standard</h3>
+          <div class="meta">2 adultes • 2 enfants</div>
+          <div class="price">80 € <span class="meta">/ nuit</span></div>
+          <div class="actions">
+            <a class="btn ghost" href="room-details.html?id=2">Détails</a>
+            <a class="btn primary" href="booking.html?roomId=2">Réserver</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1600&q=80" alt="Suite"></div>
+        <div class="card-body">
+          <span class="badge">★ Suite</span>
+          <h3>Suite Supérieure</h3>
+          <div class="meta">4 adultes • 3 enfants</div>
+          <div class="price">200 € <span class="meta">/ nuit</span></div>
+          <div class="actions">
+            <a class="btn ghost" href="room-details.html?id=3">Détails</a>
+            <a class="btn primary" href="booking.html?roomId=3">Réserver</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="banner">
+      <div class="bg" id="bannerImage"></div>
+      <div class="overlay"></div>
+      <div class="content">
+        <div class="kicker" style="color:#fff">signature</div>
+        <h2>SEA PEARL</h2>
+        <p style="max-width:58ch; color:rgba(255,255,255,.86); margin-top:10px">
+          Plongez dans une ambiance resort, entre sérénité, raffinement et vue imprenable.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="facilities">
+  <div class="container">
+    <div class="section-title">
+      <h2>Nos facilités exclusives</h2>
+      <p>Restaurant, spa & bien-être, et piscine à débordement — tout pour votre séjour.</p>
+    </div>
+
+    <div class="grid cols-3">
+      <div class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80" alt="Restaurant"></div>
+        <div class="card-body">
+          <span class="badge">★ Restaurant</span>
+          <h3>Restaurant & Bar</h3>
+          <div class="meta">Cuisine raffinée et cocktails signature.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1600&q=80" alt="Spa"></div>
+        <div class="card-body">
+          <span class="badge">★ Spa</span>
+          <h3>Spa & Bien-être</h3>
+          <div class="meta">Massages, soins, détente totale.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600&q=80" alt="Pool"></div>
+        <div class="card-body">
+          <span class="badge">★ Piscine</span>
+          <h3>Piscine Infinity</h3>
+          <div class="meta">Vue panoramique et ambiance resort.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Avis clients</h2>
+      <p>“Un séjour exceptionnel, services impeccables, ambiance parfaite.”</p>
+    </div>
+
+    <div class="panel" style="text-align:center">
+      <div class="kicker">★★★★★</div>
+      <h3 style="margin-top:10px">Sophie Nadir</h3>
+      <p class="meta" style="margin-top:10px">
+        “Chambre magnifique, propreté irréprochable, et personnel très attentionné. Je recommande !”
+      </p>
+      <div class="small" style="margin-top:10px">1 / 3</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Dernières actualités</h2>
+      <p>Découvrez nos expériences, nouveautés et inspirations.</p>
+    </div>
+
+    <div class="grid cols-3">
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=80" alt="blog"></div>
+        <div class="card-body">
+          <span class="badge">★ Resort</span>
+          <h3>À travers notre resort</h3>
+          <div class="meta">Moments détente et vues incroyables.</div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600&q=80" alt="blog"></div>
+        <div class="card-body">
+          <span class="badge">★ Expériences</span>
+          <h3>Expériences exclusives</h3>
+          <div class="meta">Activités et excursions premium.</div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1600&q=80" alt="blog"></div>
+        <div class="card-body">
+          <span class="badge">★ Spa</span>
+          <h3>Secrets bien-être</h3>
+          <div class="meta">Conseils et rituels de relaxation.</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-title">Hôtel de Luxe</div>
+        <div class="small">Séjour premium, design élégant, service attentionné.</div>
+      </div>
+      <div>
+        <div class="footer-title">Liens</div>
+        <div class="small"><a href="rooms.html">Chambres</a></div>
+        <div class="small"><a href="booking.html">Réserver</a></div>
+        <div class="small"><a href="gallery.html">Galerie</a></div>
+      </div>
+      <div>
+        <div class="footer-title">Contact</div>
+        <div class="small">Marrakech, Maroc</div>
+        <div class="small">+212 6 XX XX XX XX</div>
+        <div class="small">contact@hotel.fr</div>
+      </div>
+      <div>
+        <div class="footer-title">Newsletter</div>
+        <div class="small">Recevez nos offres et nouveautés.</div>
+        <div style="margin-top:10px; display:flex; gap:8px">
+          <input style="flex:1; background:#fff; color:#111; border-radius:12px; border:1px solid rgba(255,255,255,.25); padding:10px 12px" placeholder="Email">
+          <button class="btn primary" type="button">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2025 Hôtel de Luxe — Tous droits réservés.</div>
+  </div>
+</footer>
+
+<!-- Modal (global) -->
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <h3 id="modalTitle">Titre</h3>
+    <div id="modalBody">Contenu</div>
+    <div class="modal-actions">
+      <button class="btn ghost" id="modalClose" type="button">Fermer</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

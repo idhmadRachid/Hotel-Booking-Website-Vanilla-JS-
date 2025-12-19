@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hôtel de Luxe | Galerie</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="brand"><span class="mark"></span>Hôtel de Luxe</div>
+    <button class="menu-toggle" id="menuToggle">Menu</button>
+    <nav class="nav" id="mainNav">
+      <a href="index.html">Accueil</a>
+      <a href="rooms.html">Chambres</a>
+      <a href="gallery.html">Galerie</a>
+      <a href="about.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn primary" href="booking.html">Réserver</a>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Galerie</h2>
+      <p>Cliquez sur une image pour l’ouvrir en grand (Popup / Modal).</p>
+    </div>
+
+    <div class="grid cols-3 gallery">
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1501117716987-c8e1ecb2100b?auto=format&fit=crop&w=1600&q=80" alt="g1" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1600&q=80" alt="g2" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600&q=80" alt="g3" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1600&q=80" alt="g4" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80" alt="g5" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1600&q=80" alt="g6" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80" alt="g7" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=1600&q=80" alt="g8" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=80" alt="g9" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-title">Hôtel de Luxe</div>
+        <div class="small">Séjour premium, design élégant, service attentionné.</div>
+      </div>
+      <div>
+        <div class="footer-title">Liens</div>
+        <div class="small"><a href="rooms.html">Chambres</a></div>
+        <div class="small"><a href="booking.html">Réserver</a></div>
+        <div class="small"><a href="gallery.html">Galerie</a></div>
+      </div>
+      <div>
+        <div class="footer-title">Contact</div>
+        <div class="small">Marrakech, Maroc</div>
+        <div class="small">+212 6 XX XX XX XX</div>
+        <div class="small">contact@hotel.fr</div>
+      </div>
+      <div>
+        <div class="footer-title">Newsletter</div>
+        <div class="small">Recevez nos offres et nouveautés.</div>
+        <div style="margin-top:10px; display:flex; gap:8px">
+          <input style="flex:1; background:#fff; color:#111; border-radius:12px; border:1px solid rgba(255,255,255,.25); padding:10px 12px" placeholder="Email">
+          <button class="btn primary" type="button">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2025 Hôtel de Luxe — Tous droits réservés.</div>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <h3 id="modalTitle">Titre</h3>
+    <div id="modalBody">Contenu</div>
+    <div class="modal-actions">
+      <button class="btn ghost" id="modalClose" type="button">Fermer</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

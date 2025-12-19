@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hôtel de Luxe | Détails Chambre</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="brand"><span class="mark"></span>Hôtel de Luxe</div>
+    <button class="menu-toggle" id="menuToggle">Menu</button>
+    <nav class="nav" id="mainNav">
+      <a href="index.html">Accueil</a>
+      <a href="rooms.html">Chambres</a>
+      <a href="gallery.html">Galerie</a>
+      <a href="about.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn primary" href="booking.html">Réserver</a>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+
+    <div class="rd-grid">
+      <!-- LEFT -->
+      <div>
+        <div class="kicker">Chambre</div>
+        <div class="rd-title" id="roomTitle">Chambre</div>
+
+        <div class="rd-rating">
+          <span class="stars">★★★★★</span>
+          <span class="dot"></span>
+          <span>4.8 (128 avis)</span>
+          <span class="dot"></span>
+          <span id="roomMeta">—</span>
+        </div>
+
+        <p class="rd-sub" id="roomDesc" style="margin-top:12px"></p>
+
+        <!-- Gallery -->
+        <div style="margin-top:16px">
+          <div class="gallery-main">
+            <img id="galleryMainImg" src="" alt="Chambre">
+          </div>
+          <div class="gallery-thumbs" id="galleryThumbs"></div>
+        </div>
+
+        <div class="panel" style="margin-top:16px">
+          <h3>Description</h3>
+          <p class="small" style="margin-top:10px">
+            Profitez d’une ambiance raffinée, d’un confort premium et d’une attention particulière aux détails.
+            Cette page est une démo (HTML/CSS/JS) : les informations changent selon la chambre choisie.
+          </p>
+
+          <h3 style="margin-top:16px">Équipements inclus</h3>
+          <ul class="list" id="amenities"></ul>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <aside class="rd-box">
+        <div class="price-box">
+          <div class="price-row">
+            <div>
+              <div class="kicker">À partir de</div>
+              <div class="price-big" id="roomPrice">—</div>
+              <div class="small">par nuit (hors taxes)</div>
+            </div>
+            <span class="badge">★ Meilleur prix</span>
+          </div>
+
+          <div class="mini-kpis">
+            <div class="kpi">
+              <div class="t">Capacité</div>
+              <div class="v" id="capKpi">—</div>
+            </div>
+            <div class="kpi">
+              <div class="t">Type</div>
+              <div class="v" id="typeKpi">—</div>
+            </div>
+          </div>
+
+          <div class="rd-actions">
+            <a class="btn primary" id="bookThisRoom" href="booking.html">Réserver cette chambre</a>
+            <a class="btn ghost" href="rooms.html">Retour</a>
+          </div>
+
+          <div class="panel" style="margin-top:14px; box-shadow:none">
+            <h3>Infos rapides</h3>
+            <ul class="list">
+              <li>Check-in : 14:00</li>
+              <li>Check-out : 12:00</li>
+              <li>Wi-Fi gratuit</li>
+              <li>Annulation flexible (selon conditions)</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+  </div>
+</section>
+
+<!-- CHOIX FORMULE + EXTRAS (قبل Policies) -->
+<section class="section-slim">
+  <div class="container">
+    <div class="rd-grid" style="grid-template-columns: 1.25fr .75fr">
+
+      <div>
+        <!-- Plans -->
+        <div class="choice-block">
+          <div class="choice-head">
+            <h3>Choisissez votre formule</h3>
+            <div class="small">Prix <b>par nuit</b>.</div>
+          </div>
+
+          <div class="choice-grid" id="plansGrid"></div>
+        </div>
+
+        <!-- Extras -->
+        <div class="choice-block" style="margin-top:14px">
+          <div class="choice-head">
+            <h3>Services additionnels</h3>
+            <div class="small">Optionnel</div>
+          </div>
+
+          <div class="extras-list" id="extrasList"></div>
+          <div class="small" style="margin-top:10px">
+            Les services sélectionnés s’ajoutent au total (démo).
+          </div>
+        </div>
+      </div>
+
+      <!-- Summary -->
+      <aside class="rd-box">
+        <div class="price-box">
+          <div class="price-row">
+            <div>
+              <div class="kicker">Résumé</div>
+              <div class="small" id="selectedPlanName">—</div>
+            </div>
+            <span class="badge">★ Personnalisé</span>
+          </div>
+
+          <div class="summary-line">
+            <span>Chambre / nuit</span>
+            <b id="summaryRoomPrice">—</b>
+          </div>
+          <div class="summary-line">
+            <span>Formule / nuit</span>
+            <b id="summaryPlanDelta">—</b>
+          </div>
+          <div class="summary-line">
+            <span>Extras / nuit</span>
+            <b id="summaryExtras">—</b>
+          </div>
+
+          <div class="total-line">
+            <div class="label">Total / nuit</div>
+            <div class="value" id="summaryTotalNight">—</div>
+          </div>
+
+          <div class="rd-actions">
+            <a class="btn primary" id="bookWithOptions" href="booking.html">Réserver maintenant</a>
+            <a class="btn ghost" href="rooms.html">Retour aux chambres</a>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- POLICIES -->
+<section class="section-slim" style="background:#f6f1e9; border-top:1px solid var(--line); border-bottom:1px solid var(--line)">
+  <div class="container">
+    <div class="section-title" style="margin-bottom:18px">
+      <h2>Politiques de remboursement</h2>
+      <p>Informations importantes avant de réserver (démo).</p>
+    </div>
+
+    <div class="policies-grid">
+      <div class="policy-card open">
+        <div class="head">
+          <h4>Annulation gratuite</h4>
+          <span class="tag">Recommandé</span>
+        </div>
+        <div class="policy-body">
+          Annulation sans frais jusqu’à 48h avant l’arrivée. Passé ce délai, la 1ère nuit peut être facturée.
+        </div>
+      </div>
+
+      <div class="policy-card">
+        <div class="head">
+          <h4>Non remboursable</h4>
+          <span class="tag">Économie</span>
+        </div>
+        <div class="policy-body">
+          Offre spéciale : paiement à l’avance, non remboursable.
+        </div>
+      </div>
+
+      <div class="policy-card">
+        <div class="head">
+          <h4>Paiement</h4>
+          <span class="tag">Sécurisé</span>
+        </div>
+        <div class="policy-body">
+          Paiement sécurisé (démo). Dans un vrai site: Stripe/PayPal + email confirmation.
+        </div>
+      </div>
+
+      <div class="policy-card">
+        <div class="head">
+          <h4>Règlement intérieur</h4>
+          <span class="tag">Important</span>
+        </div>
+        <div class="policy-body">
+          Respect du calme à partir de 22h. Caution possible selon la chambre.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOTEL GALLERY -->
+<section class="section-slim">
+  <div class="container">
+    <div class="section-title" style="margin-bottom:18px">
+      <h2>Galerie d’images de l’hôtel</h2>
+      <p>Quelques moments & espaces pour vous inspirer.</p>
+    </div>
+
+    <div class="grid cols-3 gallery">
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1501117716987-c8e1ecb2100b?auto=format&fit=crop&w=1600&q=80" alt="h1" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1600&q=80" alt="h2" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600&q=80" alt="h3" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1600&q=80" alt="h4" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80" alt="h5" loading="lazy"></div></div>
+      <div class="card"><div class="thumb"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=80" alt="h6" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-title">Hôtel de Luxe</div>
+        <div class="small">Séjour premium, design élégant, service attentionné.</div>
+      </div>
+      <div>
+        <div class="footer-title">Liens</div>
+        <div class="small"><a href="rooms.html">Chambres</a></div>
+        <div class="small"><a href="booking.html">Réserver</a></div>
+        <div class="small"><a href="gallery.html">Galerie</a></div>
+      </div>
+      <div>
+        <div class="footer-title">Contact</div>
+        <div class="small">Marrakech, Maroc</div>
+        <div class="small">+212 6 XX XX XX XX</div>
+        <div class="small">contact@hotel.fr</div>
+      </div>
+      <div>
+        <div class="footer-title">Newsletter</div>
+        <div class="small">Recevez nos offres et nouveautés.</div>
+        <div style="margin-top:10px; display:flex; gap:8px">
+          <input style="flex:1; background:#fff; color:#111; border-radius:12px; border:1px solid rgba(255,255,255,.25); padding:10px 12px" placeholder="Email">
+          <button class="btn primary" type="button">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2025 Hôtel de Luxe — Tous droits réservés.</div>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <h3 id="modalTitle">Titre</h3>
+    <div id="modalBody">Contenu</div>
+    <div class="modal-actions">
+      <button class="btn ghost" id="modalClose" type="button">Fermer</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+
+<script>
+  // Accordion policies
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".policy-card .head").forEach(h=>{
+      h.addEventListener("click", ()=> h.parentElement.classList.toggle("open"));
+    });
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hôtel de Luxe | Contact</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="brand"><span class="mark"></span>Hôtel de Luxe</div>
+    <button class="menu-toggle" id="menuToggle">Menu</button>
+    <nav class="nav" id="mainNav">
+      <a href="index.html">Accueil</a>
+      <a href="rooms.html">Chambres</a>
+      <a href="gallery.html">Galerie</a>
+      <a href="about.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn primary" href="booking.html">Réserver</a>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Contact</h2>
+      <p>Une question ? Un besoin spécial ? Écrivez-nous — réponse rapide.</p>
+    </div>
+
+    <div class="details">
+      <form class="panel form" id="contactForm">
+        <div class="kicker">Formulaire</div>
+        <h3 style="margin-top:8px">Envoyer un message</h3>
+
+        <div class="field" style="margin-top:12px">
+          <label>Nom</label>
+          <input id="cname" required placeholder="Votre nom">
+        </div>
+
+        <div class="field">
+          <label>Email</label>
+          <input id="cemail" type="email" required placeholder="vous@email.com">
+        </div>
+
+        <div class="field">
+          <label>Message</label>
+          <textarea id="cmessage" rows="6" required placeholder="Votre message..."></textarea>
+        </div>
+
+        <div class="error" id="contactError"></div>
+
+        <button class="btn primary" style="width:100%; border-radius:12px" type="submit">
+          Envoyer
+        </button>
+
+        <div class="small" style="margin-top:10px">
+          (Démo) L’envoi affiche une confirmation via Popup / Modal.
+        </div>
+      </form>
+
+      <aside class="panel">
+        <div class="kicker">Informations</div>
+        <h3 style="margin-top:8px">Nous trouver</h3>
+
+        <div class="small" style="margin-top:10px">
+          Adresse : Marrakech, Maroc<br>
+          Téléphone : +212 6 XX XX XX XX<br>
+          Email : contact@hotel.fr
+        </div>
+
+        <h3 style="margin-top:16px">Carte</h3>
+        <div style="border-radius:16px; overflow:hidden; border:1px solid var(--line); margin-top:10px">
+          <iframe
+            width="100%" height="280" style="border:0"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Marrakech&output=embed"></iframe>
+        </div>
+
+        <div style="margin-top:14px">
+          <a class="btn ghost" style="width:100%; border-radius:12px" href="booking.html">Réserver maintenant</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-title">Hôtel de Luxe</div>
+        <div class="small">Séjour premium, design élégant, service attentionné.</div>
+      </div>
+      <div>
+        <div class="footer-title">Liens</div>
+        <div class="small"><a href="rooms.html">Chambres</a></div>
+        <div class="small"><a href="booking.html">Réserver</a></div>
+        <div class="small"><a href="gallery.html">Galerie</a></div>
+      </div>
+      <div>
+        <div class="footer-title">Contact</div>
+        <div class="small">Marrakech, Maroc</div>
+        <div class="small">+212 6 XX XX XX XX</div>
+        <div class="small">contact@hotel.fr</div>
+      </div>
+      <div>
+        <div class="footer-title">Newsletter</div>
+        <div class="small">Recevez nos offres et nouveautés.</div>
+        <div style="margin-top:10px; display:flex; gap:8px">
+          <input style="flex:1; background:#fff; color:#111; border-radius:12px; border:1px solid rgba(255,255,255,.25); padding:10px 12px" placeholder="Email">
+          <button class="btn primary" type="button">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2025 Hôtel de Luxe — Tous droits réservés.</div>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <h3 id="modalTitle">Titre</h3>
+    <div id="modalBody">Contenu</div>
+    <div class="modal-actions">
+      <button class="btn ghost" id="modalClose" type="button">Fermer</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

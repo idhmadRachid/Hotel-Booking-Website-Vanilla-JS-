@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hôtel de Luxe | Chambres</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="brand"><span class="mark"></span>Hôtel de Luxe</div>
+    <button class="menu-toggle" id="menuToggle">Menu</button>
+    <nav class="nav" id="mainNav">
+      <a href="index.html">Accueil</a>
+      <a href="rooms.html">Chambres</a>
+      <a href="gallery.html">Galerie</a>
+      <a href="about.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn primary" href="booking.html">Réserver</a>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Nos Chambres</h2>
+      <p>Filtrez par type, prix et capacité — puis réservez en quelques clics.</p>
+      <div class="small" id="roomsCount"></div>
+    </div>
+
+    <div class="filterbar">
+      <input id="q" placeholder="Rechercher (nom / description)..." />
+      <select id="type">
+        <option value="all">Tous les types</option>
+        <option value="Standard">Standard</option>
+        <option value="Deluxe">Deluxe</option>
+        <option value="Suite">Suite</option>
+      </select>
+      <input id="persons" type="number" min="1" placeholder="Min personnes" />
+      <input id="maxPrice" type="number" min="1" placeholder="Prix max (€)" />
+      <button class="btn primary" id="resetFilters" type="button">Réinitialiser</button>
+    </div>
+
+    <div class="grid cols-3" id="roomsGrid"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-title">Hôtel de Luxe</div>
+        <div class="small">Séjour premium, design élégant, service attentionné.</div>
+      </div>
+      <div>
+        <div class="footer-title">Liens</div>
+        <div class="small"><a href="rooms.html">Chambres</a></div>
+        <div class="small"><a href="booking.html">Réserver</a></div>
+        <div class="small"><a href="gallery.html">Galerie</a></div>
+      </div>
+      <div>
+        <div class="footer-title">Contact</div>
+        <div class="small">Marrakech, Maroc</div>
+        <div class="small">+212 6 XX XX XX XX</div>
+        <div class="small">contact@hotel.fr</div>
+      </div>
+      <div>
+        <div class="footer-title">Newsletter</div>
+        <div class="small">Recevez nos offres et nouveautés.</div>
+        <div style="margin-top:10px; display:flex; gap:8px">
+          <input style="flex:1; background:#fff; color:#111; border-radius:12px; border:1px solid rgba(255,255,255,.25); padding:10px 12px" placeholder="Email">
+          <button class="btn primary" type="button">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2025 Hôtel de Luxe — Tous droits réservés.</div>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <h3 id="modalTitle">Titre</h3>
+    <div id="modalBody">Contenu</div>
+    <div class="modal-actions">
+      <button class="btn ghost" id="modalClose" type="button">Fermer</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
